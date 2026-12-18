@@ -1,0 +1,44 @@
+.header {
+  padding: 4px 2px 16px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 38px;
+  margin-bottom: 4px;
+}
+
+.eyebrow {
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.trailing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(32px, 9vw, 38px);
+  font-weight: 820;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.subtitle {
+  max-width: 46ch;
+  margin: 8px 0 0;
+  color: var(--text-2);
+  font-size: 15px;
+  font-weight: 450;
+  line-height: 1.42;
+  letter-spacing: -0.008em;
+}

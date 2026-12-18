@@ -1,0 +1,164 @@
+.card {
+  padding: 18px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--icon-outline);
+  border-radius: 16px;
+  background: #0b0c10;
+}
+
+.headText {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 720;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 790;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.text {
+  margin: 12px 0 0;
+  color: var(--text-2);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.installButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 14px;
+  padding: 0 18px;
+  border-radius: var(--pill);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 15.5px;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+  transition:
+    background 0.18s ease,
+    transform 0.16s ease;
+}
+
+.installButton:hover {
+  background: var(--accent-hover);
+}
+
+.installButton:active {
+  transform: scale(0.98);
+}
+
+.hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 14px;
+  padding: 12px 13px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+}
+
+.hintIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.hintText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
+.hintText strong {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 680;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.hintText span {
+  color: var(--text-2);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.foot {
+  margin: 10px 2px 0;
+  color: var(--text-3);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.installed {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  border: 1px solid rgba(48, 209, 88, 0.26);
+  border-radius: var(--radius-lg);
+  background: var(--success-soft);
+}
+
+.installedIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #0b0c10;
+}
+
+.installedTitle {
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.installedText {
+  margin: 1px 0 0;
+  color: var(--text-2);
+  font-size: 13px;
+}

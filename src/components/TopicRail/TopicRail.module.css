@@ -1,0 +1,125 @@
+.section {
+  margin-bottom: 28px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.headLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.glyph {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--cat-soft);
+  color: var(--cat-color);
+}
+
+.headText {
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  overflow: hidden;
+  color: var(--text);
+  font-size: 21px;
+  font-weight: 780;
+  line-height: 1.15;
+  letter-spacing: -0.028em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.count {
+  margin: 1px 0 0;
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.25;
+}
+
+.more {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 1px;
+  margin-right: -6px;
+  padding: 6px 6px 6px 10px;
+  border-radius: var(--pill);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 650;
+  transition: background 0.18s ease;
+}
+
+.more:hover {
+  background: var(--accent-soft);
+}
+
+.rail {
+  display: flex;
+  gap: 10px;
+  /* Тень карточек при наведении не должна обрезаться контейнером прокрутки. */
+  padding: 4px var(--page-pad) 8px;
+  margin: -4px calc(var(--page-pad) * -1) 0;
+  overflow-x: auto;
+  scroll-padding-inline: var(--page-pad);
+  scroll-snap-type: x proximity;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.railMore {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 104px;
+  min-height: 178px;
+  padding: 12px;
+  scroll-snap-align: start;
+  border: 1px dashed var(--separator-strong);
+  border-radius: 24px;
+  color: var(--text-2);
+  text-align: center;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease;
+}
+
+.railMore:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.railMoreCircle {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--accent);
+}
+
+.railMoreText {
+  font-size: 12.5px;
+  font-weight: 620;
+  line-height: 1.3;
+}

@@ -1,0 +1,204 @@
+.section {
+  margin-top: 30px;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 12px;
+}
+
+.heading {
+  margin: 0;
+  color: var(--text);
+  font-size: 22px;
+  font-weight: 780;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+}
+
+.caption {
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.check {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 12px 11px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.checkIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+}
+
+.checkOk .checkIcon {
+  background: var(--success-soft);
+  color: var(--green);
+}
+
+.checkNo .checkIcon {
+  background: var(--danger-soft);
+  color: var(--red);
+}
+
+.checkText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 1px;
+}
+
+.checkLabel {
+  overflow: hidden;
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 550;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.checkValue {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+.checkMark {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.checkOk .checkMark {
+  background: var(--success-soft);
+  color: var(--green);
+}
+
+.checkNo .checkMark {
+  background: var(--danger-soft);
+  color: var(--red);
+}
+
+.table {
+  margin: 10px 0 0;
+  padding: 0 15px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 11px 0;
+}
+
+.row + .row {
+  border-top: 1px solid var(--separator);
+}
+
+.row dt {
+  color: var(--text-3);
+  font-size: 11.5px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.row dd {
+  margin: 0;
+  color: var(--text);
+  font-size: 13.5px;
+  font-weight: 550;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.row code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.themeValue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--icon-outline);
+  border-radius: 6px;
+  background: var(--fact-color, var(--accent));
+}
+
+.link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 2px 0;
+  color: var(--text-3);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.footnote svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+@media (max-width: 350px) {
+  .checks {
+    gap: 6px;
+  }
+
+  .check {
+    padding: 10px 8px;
+  }
+
+  .checkLabel {
+    font-size: 11px;
+  }
+}

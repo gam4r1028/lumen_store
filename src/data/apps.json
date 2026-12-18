@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "claude",
+    "name": "Claude",
+    "tagline": "ИИ-ассистент для текста, анализа и работы с файлами",
+    "developer": "Anthropic",
+    "category": "ai",
+    "rating": 4.8,
+    "reviews": 12400,
+    "popularity": 98,
+    "addedAt": "2026-11-18",
+    "updatedAt": "2026-12-12",
+    "tags": ["ИИ", "ассистент", "текст", "документы", "анализ", "чат"],
+    "icon": "apps/icons/claude.svg",
+    "accent": "#D97757",
+    "badge": "Выбор редакции",
+    "description": [
+      "Claude — спокойный и внимательный ИИ-ассистент. Он помогает переписать текст, разобрать длинный документ, сравнить несколько вариантов и довести идею до понятного результата. Всё общение строится вокруг контекста: можно загрузить файл, вставить фрагмент кода или просто описать задачу своими словами.",
+      "Веб-версия работает как полноценное приложение: диалоги сохраняются в аккаунте, а интерфейс подстраивается под экран телефона. Это хороший выбор, когда нужен вдумчивый ответ без лишнего шума и десятков переключателей."
+    ],
+    "features": [
+      { "title": "Работа с файлами", "text": "Загружайте документы, таблицы и изображения — Claude учтёт их содержимое в ответе." },
+      { "title": "Длинный контекст", "text": "Обсуждайте большие тексты и возвращайтесь к деталям предыдущих сообщений." },
+      { "title": "Аккуратные тексты", "text": "Редактирование, сокращение, перевод и изменение тона в пару запросов." },
+      { "title": "Помощь с кодом", "text": "Объяснение ошибок, ревью фрагментов и генерация небольших функций." },
+      { "title": "История диалогов", "text": "Все переписки синхронизируются между телефоном и компьютером." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "日本語"],
+    "ageRating": "16+",
+    "price": "Бесплатно, есть подписка",
+    "screenshots": [
+      { "src": "apps/shots/claude-1.svg", "alt": "Claude: экран нового диалога с подсказками" },
+      { "src": "apps/shots/claude-2.svg", "alt": "Claude: работа с загруженным документом" },
+      { "src": "apps/shots/claude-3.svg", "alt": "Claude: список сохранённых диалогов" }
+    ],
+    "originalUrl": "https://claude.ai/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://claude.ai/",
+      "scope": "https://claude.ai/",
+      "display": "standalone",
+      "themeColor": "#D97757"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Claude. Откроется в новой вкладке — установите приложение средствами браузера." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Короткий гайд для вашего браузера: как добавить Claude на экран «Домой»." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Манифест и service worker заявлены. Откроем сайт и подскажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "tagline": "Поиск ответов со ссылками на источники",
+    "developer": "Perplexity AI",
+    "category": "ai",
+    "rating": 4.7,
+    "reviews": 6800,
+    "popularity": 88,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-14",
+    "tags": ["ИИ", "поиск", "исследования", "источники", "новости"],
+    "icon": "apps/icons/perplexity.svg",
+    "accent": "#20808D",
+    "badge": "Новое",
+    "description": [
+      "Perplexity отвечает на вопросы, сразу показывая источники. Вместо длинного списка ссылок вы получаете структурированный ответ, который можно раскрыть, проверить и уточнить следующим вопросом.",
+      "Пригодится для быстрых исследований, сравнения продуктов и чтения новостей. Можно выбрать режим поиска, уточнить регион или попросить сосредоточиться только на свежих публикациях."
+    ],
+    "features": [
+      { "title": "Ответы со ссылками", "text": "Каждый факт подкреплён источником, который легко открыть." },
+      { "title": "Уточняющие вопросы", "text": "Продолжайте диалог и сужайте тему без повторного поиска." },
+      { "title": "Свежие данные", "text": "Поиск по актуальным публикациям и новостям в реальном времени." },
+      { "title": "Коллекции", "text": "Сохраняйте удачные исследования и возвращайтесь к ним позже." },
+      { "title": "Фокус на источниках", "text": "Можно ограничить поиск академическими или официальными сайтами." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть подписка",
+    "screenshots": [
+      { "src": "apps/shots/perplexity-1.svg", "alt": "Perplexity: ответ на вопрос с карточками источников" },
+      { "src": "apps/shots/perplexity-2.svg", "alt": "Perplexity: уточняющий вопрос в диалоге" },
+      { "src": "apps/shots/perplexity-3.svg", "alt": "Perplexity: коллекция исследований" }
+    ],
+    "originalUrl": "https://www.perplexity.ai/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.perplexity.ai/",
+      "scope": "https://www.perplexity.ai/",
+      "display": "standalone",
+      "themeColor": "#20808D"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Perplexity. Откроется в новой вкладке — установите приложение из браузера." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Подскажем, как добавить Perplexity на экран «Домой» в вашем браузере." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Perplexity поддерживает установку как PWA. Откроем сайт и покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "tagline": "Заметки, документы и общие пространства",
+    "developer": "Notion Labs",
+    "category": "productivity",
+    "rating": 4.8,
+    "reviews": 28600,
+    "popularity": 96,
+    "addedAt": "2026-09-12",
+    "updatedAt": "2026-12-10",
+    "tags": ["заметки", "документы", "базы данных", "командная работа", "вики", "планирование"],
+    "icon": "apps/icons/notion.svg",
+    "accent": "#E9E9E7",
+    "badge": "Популярное",
+    "description": [
+      "Notion объединяет заметки, документы, вики и лёгкие базы данных в одном рабочем пространстве. Страницы собираются из блоков, поэтому из простого текста легко вырастает личная система: трекер привычек, конспекты, план проекта или база знаний команды.",
+      "Веб-версия почти не отличается от настольной: быстрый поиск, шаблоны и совместное редактирование доступны сразу. На iPhone и Android интерфейс аккуратно сжимается до одной колонки, а установленная PWA открывается без адресной строки."
+    ],
+    "features": [
+      { "title": "Блочный редактор", "text": "Текст, списки, таблицы, галереи и вложения комбинируются в одном документе." },
+      { "title": "Базы данных", "text": "Таблицы, канбан и календарь с фильтрами и представлениями." },
+      { "title": "Шаблоны", "text": "Готовые структуры для встреч, проектов, привычек и конспектов." },
+      { "title": "Совместная работа", "text": "Комментарии, упоминания и история изменений в реальном времени." },
+      { "title": "Быстрый поиск", "text": "Поиск по всем страницам и базам с клавиатуры или с телефона." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "한국어"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть тарифы для команд",
+    "screenshots": [
+      { "src": "apps/shots/notion-1.svg", "alt": "Notion: личная главная страница с виджетами" },
+      { "src": "apps/shots/notion-2.svg", "alt": "Notion: база задач в виде канбана" },
+      { "src": "apps/shots/notion-3.svg", "alt": "Notion: редактирование документа" }
+    ],
+    "originalUrl": "https://www.notion.so/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.notion.so/",
+      "scope": "https://www.notion.so/",
+      "display": "standalone",
+      "themeColor": "#FFFFFF"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Notion. Откроется в новой вкладке — работайте с привычным аккаунтом." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Покажем, как закрепить Notion на экране «Домой» на вашем устройстве." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Notion можно установить как PWA. Откроем сайт и подскажем нужный пункт меню." }
+    ]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "tagline": "Макеты, прототипы и дизайн-системы в браузере",
+    "developer": "Figma",
+    "category": "design-photo",
+    "rating": 4.7,
+    "reviews": 21400,
+    "popularity": 95,
+    "addedAt": "2026-09-20",
+    "updatedAt": "2026-12-08",
+    "tags": ["дизайн", "макеты", "прототипы", "интерфейсы", "совместная работа"],
+    "icon": "apps/icons/figma.svg",
+    "accent": "#A259FF",
+    "badge": "Популярное",
+    "description": [
+      "Figma — среда для совместной работы над интерфейсами. Несколько дизайнеров могут одновременно двигать слои, обсуждать детали в комментариях и собирать интерактивные прототипы, не передавая друг другу тяжёлые файлы.",
+      "Веб-версия открывает просмотр и базовое редактирование даже с телефона: удобно проверить макет в дороге, оставить правку или показать прототип заказчику. Для серьёзной работы лучше подключать клавиатуру и большой экран."
+    ],
+    "features": [
+      { "title": "Совместное редактирование", "text": "Курсоры коллег и изменения видны в реальном времени." },
+      { "title": "Прототипы", "text": "Переходы, оверлеи и анимации собираются без кода." },
+      { "title": "Комментарии", "text": "Обсуждение привязано к конкретному слою или области макета." },
+      { "title": "Библиотеки компонентов", "text": "Общие стили и компоненты синхронизируются во всех файлах." },
+      { "title": "Режим просмотра", "text": "Клиент или команда открывают прототип по ссылке в один клик." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "日本語"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть подписка",
+    "screenshots": [
+      { "src": "apps/shots/figma-1.svg", "alt": "Figma: холст с макетами мобильного приложения" },
+      { "src": "apps/shots/figma-2.svg", "alt": "Figma: панель прототипа и комментариев" },
+      { "src": "apps/shots/figma-3.svg", "alt": "Figma: библиотека компонентов" }
+    ],
+    "originalUrl": "https://www.figma.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.figma.com/files/",
+      "scope": "https://www.figma.com/",
+      "display": "standalone",
+      "themeColor": "#1E1E1E"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Figma. Откроется в новой вкладке — войдите в рабочее пространство." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить Figma на экран «Домой» на iPhone, Android или компьютере." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Установите Figma как PWA через браузер — сайт и инструкция откроются рядом." }
+    ]
+  },
+  {
+    "id": "excalidraw",
+    "name": "Excalidraw",
+    "tagline": "Доска для быстрых схем и совместных идей",
+    "developer": "Excalidraw",
+    "category": "design-photo",
+    "rating": 4.9,
+    "reviews": 5300,
+    "popularity": 89,
+    "addedAt": "2026-10-04",
+    "updatedAt": "2026-12-05",
+    "tags": ["диаграммы", "доска", "схемы", "рисование", "командная работа", "офлайн"],
+    "icon": "apps/icons/excalidraw.svg",
+    "accent": "#6965DB",
+    "badge": "Выбор редакции",
+    "description": [
+      "Excalidraw — виртуальная доска с намеренно «рукописным» стилем. Она снимает страх чистого листа: прямоугольники, стрелки и подписи выглядят живо и помогают быстро объяснить архитектуру, пользовательский сценарий или структуру команды.",
+      "Доска открывается мгновенно и отлично работает офлайн. Можно начать рисунок без регистрации, а затем поделиться ссылкой для совместного редактирования или сохранить файл локально."
+    ],
+    "features": [
+      { "title": "Рисование от руки", "text": "Фигуры, стрелки, линии и текст в узнаваемом небрежном стиле." },
+      { "title": "Совместная доска", "text": "Пригласите коллег по ссылке и рисуйте одновременно." },
+      { "title": "Работа офлайн", "text": "Доска сохраняется в браузере и доступна без интернета." },
+      { "title": "Библиотеки фигур", "text": "Готовые наборы для схем, презентаций и вайрфреймов." },
+      { "title": "Экспорт", "text": "PNG, SVG и исходный файл — в один клик." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Українська"],
+    "ageRating": "0+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/excalidraw-1.svg", "alt": "Excalidraw: доска со схемой пользовательского пути" },
+      { "src": "apps/shots/excalidraw-2.svg", "alt": "Excalidraw: панель фигур и цветов" },
+      { "src": "apps/shots/excalidraw-3.svg", "alt": "Excalidraw: совместное редактирование" }
+    ],
+    "originalUrl": "https://excalidraw.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://excalidraw.com/",
+      "scope": "https://excalidraw.com/",
+      "display": "standalone",
+      "themeColor": "#6965DB"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Excalidraw. Откроется в новой вкладке — можно рисовать сразу." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить Excalidraw на экран «Домой», чтобы доска была под рукой." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Excalidraw поддерживает установку как PWA — покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "photopea",
+    "name": "Photopea",
+    "tagline": "Мощный фоторедактор с поддержкой PSD в браузере",
+    "developer": "Ivan Kutskir",
+    "category": "design-photo",
+    "rating": 4.7,
+    "reviews": 18200,
+    "popularity": 90,
+    "addedAt": "2026-09-28",
+    "updatedAt": "2026-12-03",
+    "tags": ["фото", "редактор", "PSD", "слои", "графика", "без установки"],
+    "icon": "apps/icons/photopea.svg",
+    "accent": "#18A497",
+    "badge": "Популярное",
+    "description": [
+      "Photopea — полноценный растровый редактор, который открывается во вкладке браузера. Он понимает PSD, XCF, Sketch, Figma и RAW, поддерживает слои, маски, корректирующие слои и фильтры. Для многих задач этого достаточно, чтобы не устанавливать тяжёлый пакет на компьютер.",
+      "Интерфейс плотный, как у профессиональных редакторов, поэтому на телефоне он скорее для просмотра и небольших правок. Зато на планшете с клавиатурой или ноутбуке Photopea превращается в серьёзный рабочий инструмент."
+    ],
+    "features": [
+      { "title": "Форматы Adobe и не только", "text": "Открывайте PSD, XCF, Sketch, Figma, RAW и SVG без конвертации." },
+      { "title": "Слои и маски", "text": "Режимы наложения, маски, корректирующие слои и умные объекты." },
+      { "title": "Фильтры", "text": "Размытие, резкость, шум, искажения и стилизация." },
+      { "title": "Работа с текстом", "text": "Текстовые слои, шрифты и базовые эффекты." },
+      { "title": "Без установки", "text": "Редактор запускается в браузере и хранит файлы локально." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "中文"],
+    "ageRating": "0+",
+    "price": "Бесплатно, есть реклама",
+    "screenshots": [
+      { "src": "apps/shots/photopea-1.svg", "alt": "Photopea: редактор с открытым многослойным макетом" },
+      { "src": "apps/shots/photopea-2.svg", "alt": "Photopea: панель слоёв и инструментов" },
+      { "src": "apps/shots/photopea-3.svg", "alt": "Photopea: диалог экспорта изображения" }
+    ],
+    "originalUrl": "https://www.photopea.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.photopea.com/",
+      "scope": "https://www.photopea.com/",
+      "display": "standalone",
+      "themeColor": "#18A497"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Photopea. Откроется в новой вкладке — редактор сразу готов к работе." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как закрепить Photopea на домашнем экране или на панели приложений." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Photopea можно установить как PWA. Покажем, где браузер прячет кнопку установки." }
+    ]
+  },
+  {
+    "id": "squoosh",
+    "name": "Squoosh",
+    "tagline": "Сжатие изображений с живым сравнением результата",
+    "developer": "Google Chrome Labs",
+    "category": "design-photo",
+    "rating": 4.8,
+    "reviews": 3100,
+    "popularity": 82,
+    "addedAt": "2026-10-22",
+    "updatedAt": "2026-11-29",
+    "tags": ["фото", "сжатие", "WebP", "AVIF", "оптимизация", "офлайн"],
+    "icon": "apps/icons/squoosh.svg",
+    "accent": "#FF6F61",
+    "badge": "Нишевый фаворит",
+    "description": [
+      "Squoosh уменьшает вес изображений, не жертвуя качеством вслепую. Рядом с оригиналом показывается предпросмотр сжатой версии, а ползунок и лупа помогают оценить детали. Поддерживаются JPEG, WebP, AVIF, PNG и другие форматы.",
+      "Все вычисления происходят прямо в браузере: файлы не загружаются на сервер. Это особенно удобно для чувствительных скриншотов и фотографий. Приложение можно установить и пользоваться им даже без сети."
+    ],
+    "features": [
+      { "title": "Живое сравнение", "text": "Перетаскивайте разделитель и смотрите разницу до и после сжатия." },
+      { "title": "Современные форматы", "text": "WebP, AVIF, MozJPEG, OxiPNG и другие кодеки." },
+      { "title": "Приватность", "text": "Изображения обрабатываются локально и никуда не отправляются." },
+      { "title": "Пакетный режим", "text": "Добавляйте несколько файлов и меняйте настройки для каждого." },
+      { "title": "Работа офлайн", "text": "Установленная PWA продолжает сжимать файлы без интернета." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "日本語"],
+    "ageRating": "0+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/squoosh-1.svg", "alt": "Squoosh: сравнение оригинала и сжатого изображения" },
+      { "src": "apps/shots/squoosh-2.svg", "alt": "Squoosh: настройки формата и качества" },
+      { "src": "apps/shots/squoosh-3.svg", "alt": "Squoosh: список обработанных файлов" }
+    ],
+    "originalUrl": "https://squoosh.app/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://squoosh.app/",
+      "scope": "https://squoosh.app/",
+      "display": "standalone",
+      "themeColor": "#FF6F61"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Squoosh. Откроется в новой вкладке — перетащите изображение в окно." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить Squoosh на экран «Домой» и сжимать фото даже офлайн." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Squoosh поддерживает установку как PWA. Подскажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "pairdrop",
+    "name": "PairDrop",
+    "tagline": "Передача файлов между устройствами в локальной сети",
+    "developer": "PairDrop",
+    "category": "tools",
+    "rating": 4.8,
+    "reviews": 2600,
+    "popularity": 79,
+    "addedAt": "2026-10-30",
+    "updatedAt": "2026-12-06",
+    "tags": ["файлы", "передача", "локальная сеть", "приватность", "утилита", "P2P"],
+    "icon": "apps/icons/pairdrop.svg",
+    "accent": "#0A84FF",
+    "badge": "Нишевый фаворит",
+    "description": [
+      "PairDrop — открытый аналог AirDrop для браузера. Устройства в одной локальной сети видят друг друга автоматически: выберите собеседника, перетащите файл или отправьте ссылку. Никаких аккаунтов и облачных хранилищ.",
+      "Файлы передаются напрямую между устройствами по зашифрованному каналу. Сервис можно установить как PWA и открывать с экрана «Домой» — удобно, когда нужно быстро перекинуть фото с телефона на ноутбук."
+    ],
+    "features": [
+      { "title": "Видимость в сети", "text": "Устройства рядом определяются автоматически." },
+      { "title": "Прямая передача", "text": "Файлы идут напрямую между браузерами через WebRTC." },
+      { "title": "Без аккаунта", "text": "Не нужны регистрация, почта и установка на компьютер." },
+      { "title": "Текст и ссылки", "text": "Можно отправить не только файл, но и сообщение или URL." },
+      { "title": "Открытый код", "text": "Проект можно развернуть на своём сервере." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "中文"],
+    "ageRating": "0+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/pairdrop-1.svg", "alt": "PairDrop: список устройств рядом" },
+      { "src": "apps/shots/pairdrop-2.svg", "alt": "PairDrop: отправка файла с прогрессом" },
+      { "src": "apps/shots/pairdrop-3.svg", "alt": "PairDrop: подключение нового устройства по коду" }
+    ],
+    "originalUrl": "https://pairdrop.net/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://pairdrop.net/",
+      "scope": "https://pairdrop.net/",
+      "display": "standalone",
+      "themeColor": "#0A84FF"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт PairDrop. Откроется в новой вкладке — устройства в одной сети появятся сами." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить PairDrop на экран «Домой», чтобы быстро передавать файлы." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "PairDrop устанавливается как PWA. Покажем, где браузер предлагает установку." }
+    ]
+  },
+  {
+    "id": "proton-mail",
+    "name": "Proton Mail",
+    "tagline": "Зашифрованная почта и календарь в одном месте",
+    "developer": "Proton AG",
+    "category": "tools",
+    "rating": 4.6,
+    "reviews": 9700,
+    "popularity": 86,
+    "addedAt": "2026-09-25",
+    "updatedAt": "2026-12-01",
+    "tags": ["почта", "шифрование", "приватность", "календарь", "безопасность", "инструменты"],
+    "icon": "apps/icons/proton-mail.svg",
+    "accent": "#6D4AFF",
+    "description": [
+      "Proton Mail — почтовый сервис со сквозным шифрованием писем. Веб-клиент объединяет входящие, календарь, контакты и файлы, а интерфейс остаётся спокойным даже при плотном потоке сообщений.",
+      "Установленная PWA открывается в отдельном окне и поддерживает уведомления о новых письмах в поддерживаемых браузерах. Это удобный способ держать защищённую почту под рукой без установки отдельного приложения."
+    ],
+    "features": [
+      { "title": "Сквозное шифрование", "text": "Содержимое писем защищено, включая вложения." },
+      { "title": "Календарь и контакты", "text": "Встречи и адресная книга встроены в почтовый интерфейс." },
+      { "title": "Фильтры и папки", "text": "Автоматическая сортировка входящих по отправителю и теме." },
+      { "title": "Алиасы и домены", "text": "Дополнительные адреса и собственный домен на платных тарифах." },
+      { "title": "Тёмная тема", "text": "Комфортное чтение вечером и экономия батареи на OLED." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Polski"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть подписка",
+    "screenshots": [
+      { "src": "apps/shots/proton-mail-1.svg", "alt": "Proton Mail: список входящих писем" },
+      { "src": "apps/shots/proton-mail-2.svg", "alt": "Proton Mail: открытое зашифрованное письмо" },
+      { "src": "apps/shots/proton-mail-3.svg", "alt": "Proton Mail: календарь на неделю" }
+    ],
+    "originalUrl": "https://mail.proton.me/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://mail.proton.me/",
+      "scope": "https://mail.proton.me/",
+      "display": "standalone",
+      "themeColor": "#6D4AFF"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный веб-клиент Proton Mail. Откроется в новой вкладке — войдите в свой аккаунт." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить Proton Mail на экран «Домой» или панель приложений." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Почта устанавливается как PWA. Откроем сайт и покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "tagline": "Список задач, который не перегружает",
+    "developer": "Doist",
+    "category": "productivity",
+    "rating": 4.8,
+    "reviews": 15200,
+    "popularity": 91,
+    "addedAt": "2026-10-01",
+    "updatedAt": "2026-12-09",
+    "tags": ["задачи", "планирование", "проекты", "напоминания", "продуктивность", "GTD"],
+    "icon": "apps/icons/todoist.svg",
+    "accent": "#E44332",
+    "badge": "Выбор редакции",
+    "description": [
+      "Todoist помогает держать в голове меньше: задачи собираются в проекты, разбиваются на подзадачи и получают сроки. Естественный ввод вроде «завтра в 10 позвонить в клинику» сам превращается в задачу с датой и напоминанием.",
+      "Веб-версия быстрая и предсказуемая, а установленная PWA открывается с экрана «Домой» как отдельное приложение. Синхронизация между устройствами происходит почти мгновенно, поэтому список всегда актуален."
+    ],
+    "features": [
+      { "title": "Быстрое добавление", "text": "Даты, метки и проекты распознаются прямо из текста задачи." },
+      { "title": "Проекты и разделы", "text": "Группируйте дела по контексту и разбивайте крупные цели." },
+      { "title": "Приоритеты", "text": "Четыре уровня важности и фильтры для фокуса на главном." },
+      { "title": "Повторяющиеся задачи", "text": "Гибкие правила для ежедневных и еженедельных дел." },
+      { "title": "Синхронизация", "text": "Задачи и комментарии обновляются на всех устройствах." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Português"],
+    "ageRating": "0+",
+    "price": "Бесплатно, есть Pro",
+    "screenshots": [
+      { "src": "apps/shots/todoist-1.svg", "alt": "Todoist: список задач на сегодня" },
+      { "src": "apps/shots/todoist-2.svg", "alt": "Todoist: проект с разделами и приоритетами" },
+      { "src": "apps/shots/todoist-3.svg", "alt": "Todoist: календарь на неделю" }
+    ],
+    "originalUrl": "https://app.todoist.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://app.todoist.com/",
+      "scope": "https://app.todoist.com/",
+      "display": "standalone",
+      "themeColor": "#E44332"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Todoist. Откроется в новой вкладке — войдите, чтобы увидеть свои задачи." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как закрепить Todoist на экране «Домой» и открывать список в один тап." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Todoist устанавливается как PWA. Подскажем, где браузер прячет кнопку установки." }
+    ]
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "tagline": "Бесконечная доска для командной работы",
+    "developer": "RealtimeBoard",
+    "category": "productivity",
+    "rating": 4.6,
+    "reviews": 11800,
+    "popularity": 85,
+    "addedAt": "2026-09-16",
+    "updatedAt": "2026-11-27",
+    "tags": ["доска", "воркшоп", "схемы", "команда", "стикеры", "планирование"],
+    "icon": "apps/icons/miro.svg",
+    "accent": "#FFD02F",
+    "description": [
+      "Miro — простор для командных воркшопов, карт пользовательских путей и планирования спринтов. На бесконечном холсте умещаются стикеры, таблицы, схемы, изображения и таймеры обратного отсчёта.",
+      "Веб-версия позволяет быстро подключиться к доске по ссылке и работать вместе с командой. На телефоне удобно просматривать и комментировать, а на планшете или компьютере — полноценно редактировать."
+    ],
+    "features": [
+      { "title": "Бесконечный холст", "text": "Масштабируйте доску от общего плана до отдельной заметки." },
+      { "title": "Стикеры и голосование", "text": "Фасилитация встреч с таймерами и голосованием." },
+      { "title": "Готовые шаблоны", "text": "Ретроспективы, карты эмпатии, роадмапы и канбан." },
+      { "title": "Интеграции", "text": "Встраивание макетов, документов и задач из других сервисов." },
+      { "title": "Комментарии", "text": "Обсуждения и упоминания участников прямо на доске." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "日本語"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть тарифы для команд",
+    "screenshots": [
+      { "src": "apps/shots/miro-1.svg", "alt": "Miro: доска с картой пользовательского пути" },
+      { "src": "apps/shots/miro-2.svg", "alt": "Miro: стикеры и голосование команды" },
+      { "src": "apps/shots/miro-3.svg", "alt": "Miro: библиотека шаблонов" }
+    ],
+    "originalUrl": "https://miro.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://miro.com/app/",
+      "scope": "https://miro.com/",
+      "display": "standalone",
+      "themeColor": "#FFD02F"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Miro. Откроется в новой вкладке — выберите доску или создайте новую." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить Miro на экран «Домой», чтобы доски были под рукой." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Miro устанавливается как PWA. Покажем, где нажать «Установить» в вашем браузере." }
+    ]
+  },
+  {
+    "id": "wise",
+    "name": "Wise",
+    "tagline": "Международные переводы по прозрачному курсу",
+    "developer": "Wise Payments",
+    "category": "finance",
+    "rating": 4.6,
+    "reviews": 22600,
+    "popularity": 84,
+    "addedAt": "2026-09-08",
+    "updatedAt": "2026-12-07",
+    "tags": ["финансы", "переводы", "валюты", "карта", "банк", "путешествия"],
+    "icon": "apps/icons/wise.svg",
+    "accent": "#9FE870",
+    "description": [
+      "Wise помогает отправлять деньги за границу и тратить в другой валюте. В интерфейсе сразу видно итоговую сумму, комиссию и реальный курс — без скрытых наценок и мелкого шрифта.",
+      "Веб-приложение удобно для проверки баланса, отправки перевода и управления картой. После установки PWA открывается в отдельном окне, а вход защищён подтверждением на телефоне."
+    ],
+    "features": [
+      { "title": "Прозрачная комиссия", "text": "Итоговая сумма и курс видны до подтверждения перевода." },
+      { "title": "Мультивалютный счёт", "text": "Храните деньги в разных валютах и переключайтесь между ними." },
+      { "title": "Карта Wise", "text": "Заказывайте и управляйте картой из веб-кабинета." },
+      { "title": "История операций", "text": "Понятный список платежей с поиском и фильтрами." },
+      { "title": "Уведомления", "text": "PWA сообщает о входящих переводах в поддерживаемых браузерах." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Polski"],
+    "ageRating": "18+",
+    "price": "Бесплатно, комиссия за переводы",
+    "screenshots": [
+      { "src": "apps/shots/wise-1.svg", "alt": "Wise: расчёт перевода с курсом и комиссией" },
+      { "src": "apps/shots/wise-2.svg", "alt": "Wise: мультивалютный баланс" },
+      { "src": "apps/shots/wise-3.svg", "alt": "Wise: история операций по карте" }
+    ],
+    "originalUrl": "https://wise.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://wise.com/",
+      "scope": "https://wise.com/",
+      "display": "standalone",
+      "themeColor": "#9FE870"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Wise. Откроется в новой вкладке — войдите в личный кабинет." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить веб-кабинет Wise на экран «Домой» или рабочий стол." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Wise поддерживает установку как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "revolut",
+    "name": "Revolut",
+    "tagline": "Счета, карты и переводы в одном веб-кабинете",
+    "developer": "Revolut",
+    "category": "finance",
+    "rating": 4.5,
+    "reviews": 19800,
+    "popularity": 78,
+    "addedAt": "2026-10-12",
+    "updatedAt": "2026-12-04",
+    "tags": ["финансы", "счёт", "карта", "переводы", "бюджет", "криптовалюта"],
+    "icon": "apps/icons/revolut.svg",
+    "accent": "#FFFFFF",
+    "description": [
+      "Revolut объединяет банковские счета, карты, обмен валют и аналитику расходов. Веб-версия показывает балансы и последние операции в лаконичном интерфейсе, а подтверждение действий приходит на телефон.",
+      "Это удобный дополнительный канал доступа: проверить списание, заблокировать карту или посмотреть отчёт по категориям можно с любого компьютера. Установленная PWA открывается как самостоятельное окно."
+    ],
+    "features": [
+      { "title": "Счета и карты", "text": "Балансы, реквизиты и управление картой в одном месте." },
+      { "title": "Аналитика расходов", "text": "Категории и графики за месяц помогают понять структуру трат." },
+      { "title": "Переводы", "text": "Отправляйте деньги по реквизитам или ссылке." },
+      { "title": "Обмен валют", "text": "Просмотр курсов и обмен между доступными валютами." },
+      { "title": "Безопасный вход", "text": "Подтверждение операций в мобильном приложении." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Polski"],
+    "ageRating": "18+",
+    "price": "Бесплатно, есть платные тарифы",
+    "screenshots": [
+      { "src": "apps/shots/revolut-1.svg", "alt": "Revolut: главный экран с балансами" },
+      { "src": "apps/shots/revolut-2.svg", "alt": "Revolut: аналитика расходов по категориям" },
+      { "src": "apps/shots/revolut-3.svg", "alt": "Revolut: управление картой" }
+    ],
+    "originalUrl": "https://www.revolut.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.revolut.com/",
+      "scope": "https://www.revolut.com/",
+      "display": "standalone",
+      "themeColor": "#0B0B0F"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Revolut. Откроется в новой вкладке — доступ зависит от вашего региона." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как закрепить веб-кабинет Revolut на экране «Домой» или панели приложений." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Revolut можно установить как PWA. Покажем, где браузер предлагает установку." }
+    ]
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram Web",
+    "tagline": "Мессенджер, который живёт в браузере",
+    "developer": "Telegram FZ-LLC",
+    "category": "communication",
+    "rating": 4.8,
+    "reviews": 41200,
+    "popularity": 93,
+    "addedAt": "2026-09-05",
+    "updatedAt": "2026-12-11",
+    "tags": ["мессенджер", "чаты", "каналы", "файлы", "звонки", "общение"],
+    "icon": "apps/icons/telegram.svg",
+    "accent": "#2AABEE",
+    "description": [
+      "Telegram Web открывает чаты, каналы и медиа прямо в браузере. Сообщения синхронизируются с телефоном и компьютером, а интерфейс почти не отличается от настольного клиента.",
+      "Веб-версию можно установить как PWA: она открывается в отдельном окне, поддерживает несколько аккаунтов и быстро переключается между папками. Для входа достаточно отсканировать QR-код в приложении."
+    ],
+    "features": [
+      { "title": "Все чаты рядом", "text": "Личные диалоги, группы и каналы в одном списке." },
+      { "title": "Медиа и файлы", "text": "Просмотр фото, видео и документов без скачивания." },
+      { "title": "Папки", "text": "Группируйте чаты по темам и проектам." },
+      { "title": "Несколько аккаунтов", "text": "Переключайтесь между рабочим и личным профилем." },
+      { "title": "Горячие клавиши", "text": "Быстрый поиск, переход к непрочитанным и навигация." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "العربية"],
+    "ageRating": "16+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/telegram-1.svg", "alt": "Telegram Web: список чатов и папок" },
+      { "src": "apps/shots/telegram-2.svg", "alt": "Telegram Web: переписка в канале" },
+      { "src": "apps/shots/telegram-3.svg", "alt": "Telegram Web: профиль и настройки" }
+    ],
+    "originalUrl": "https://web.telegram.org/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://web.telegram.org/",
+      "scope": "https://web.telegram.org/",
+      "display": "standalone",
+      "themeColor": "#2AABEE"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный Telegram Web. Откроется в новой вкладке — войдите по QR-коду." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить Telegram Web на экран «Домой» или рабочий стол." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Telegram Web устанавливается как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "tagline": "Музыка, подкасты и плейлисты в веб-плеере",
+    "developer": "Spotify AB",
+    "category": "music",
+    "rating": 4.7,
+    "reviews": 38600,
+    "popularity": 94,
+    "addedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
+    "tags": ["музыка", "подкасты", "плейлисты", "стриминг", "аудиокниги"],
+    "icon": "apps/icons/spotify.svg",
+    "accent": "#1DB954",
+    "badge": "Популярное",
+    "description": [
+      "Веб-плеер Spotify даёт доступ к миллионам треков, подкастам и персональным рекомендациям без установки отдельной программы. Поиск, библиотека и очередь воспроизведения собраны в одном окне.",
+      "Установленная PWA открывается в отдельном окне и поддерживает управление воспроизведением с клавиатуры. Качество и доступные функции зависят от тарифа и региона."
+    ],
+    "features": [
+      { "title": "Плейлисты и рекомендации", "text": "Персональные подборки обновляются под ваши вкусы." },
+      { "title": "Подкасты", "text": "Подписки на шоу и продолжение с последней секунды." },
+      { "title": "Поиск", "text": "Треки, исполнители, альбомы и подкасты в одной строке." },
+      { "title": "Очередь", "text": "Управляйте порядком воспроизведения и сохраняйте находки." },
+      { "title": "Совместные плейлисты", "text": "Друзья могут добавлять треки в общую подборку." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Português"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть Premium",
+    "screenshots": [
+      { "src": "apps/shots/spotify-1.svg", "alt": "Spotify: главная страница с рекомендациями" },
+      { "src": "apps/shots/spotify-2.svg", "alt": "Spotify: плеер и очередь треков" },
+      { "src": "apps/shots/spotify-3.svg", "alt": "Spotify: библиотека плейлистов" }
+    ],
+    "originalUrl": "https://open.spotify.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://open.spotify.com/",
+      "scope": "https://open.spotify.com/",
+      "display": "standalone",
+      "themeColor": "#1DB954"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный веб-плеер Spotify. Откроется в новой вкладке — войдите в аккаунт." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить Spotify Web Player на экран «Домой» или рабочий стол." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Веб-плеер устанавливается как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "trivago",
+    "name": "Trivago",
+    "tagline": "Сравнение цен на отели и жильё",
+    "developer": "trivago N.V.",
+    "category": "travel",
+    "rating": 4.5,
+    "reviews": 8400,
+    "popularity": 81,
+    "addedAt": "2026-10-18",
+    "updatedAt": "2026-12-02",
+    "tags": ["путешествия", "отели", "жильё", "цены", "бронирование", "отзывы"],
+    "icon": "apps/icons/trivago.svg",
+    "accent": "#E30613",
+    "description": [
+      "Trivago сравнивает предложения отелей на десятках площадок бронирования. Укажите город, даты и число гостей — сервис покажет варианты с ценами, рейтингом и расстоянием до центра.",
+      "Веб-приложение адаптировано для телефона: карта, фильтры и карточки отелей быстро переключаются, а результаты можно отфильтровать по завтраку, бассейну или отмене брони. Установленная PWA открывается как отдельное приложение."
+    ],
+    "features": [
+      { "title": "Сравнение цен", "text": "Предложения разных площадок для одного и того же номера." },
+      { "title": "Карта", "text": "Отели на карте с ценой и рейтингом рядом." },
+      { "title": "Умные фильтры", "text": "Завтрак, парковка, бассейн, отмена и другие параметры." },
+      { "title": "Отзывы", "text": "Агрегированные оценки гостей по категориям." },
+      { "title": "Избранное", "text": "Сохраняйте отели и возвращайтесь к сравнению." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Türkçe"],
+    "ageRating": "0+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/trivago-1.svg", "alt": "Trivago: поиск отелей в городе" },
+      { "src": "apps/shots/trivago-2.svg", "alt": "Trivago: карточка отеля с ценами площадок" },
+      { "src": "apps/shots/trivago-3.svg", "alt": "Trivago: карта с отелями и фильтрами" }
+    ],
+    "originalUrl": "https://www.trivago.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.trivago.com/",
+      "scope": "https://www.trivago.com/",
+      "display": "standalone",
+      "themeColor": "#E30613"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Trivago. Откроется в новой вкладке — начните поиск жилья." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить Trivago на экран «Домой» перед поездкой." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Trivago устанавливается как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "aliexpress",
+    "name": "AliExpress",
+    "tagline": "Витрина товаров и заказы без установки магазина",
+    "developer": "AliExpress",
+    "category": "shopping",
+    "rating": 4.4,
+    "reviews": 52400,
+    "popularity": 83,
+    "addedAt": "2026-09-22",
+    "updatedAt": "2026-12-12",
+    "tags": ["покупки", "маркетплейс", "доставка", "скидки", "заказы", "товары"],
+    "icon": "apps/icons/aliexpress.svg",
+    "accent": "#FF4747",
+    "description": [
+      "AliExpress в браузере — это та же витрина с миллионами товаров, фильтрами и отзывами. Можно сравнивать цены, добавлять позиции в корзину и отслеживать доставку, не устанавливая магазин приложения.",
+      "PWA открывается в отдельном окне и запоминает выбранный регион и валюту. Для оплаты и входа используются защищённые страницы сервиса; доступные способы зависят от страны."
+    ],
+    "features": [
+      { "title": "Умный поиск", "text": "Поиск по фото, фильтры по цене, рейтингу и доставке." },
+      { "title": "Корзина и купоны", "text": "Скидки и купоны применяются на этапе оформления." },
+      { "title": "Отслеживание заказов", "text": "Статусы доставки и история покупок в одном разделе." },
+      { "title": "Отзывы с фото", "text": "Оценки покупателей помогают выбрать размер и продавца." },
+      { "title": "Выбор региона", "text": "Язык, валюта и доступные товары подстраиваются под страну." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Español", "Français", "Português", "العربية"],
+    "ageRating": "12+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/aliexpress-1.svg", "alt": "AliExpress: лента рекомендованных товаров" },
+      { "src": "apps/shots/aliexpress-2.svg", "alt": "AliExpress: карточка товара с отзывами" },
+      { "src": "apps/shots/aliexpress-3.svg", "alt": "AliExpress: корзина и оформление заказа" }
+    ],
+    "originalUrl": "https://www.aliexpress.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.aliexpress.com/",
+      "scope": "https://www.aliexpress.com/",
+      "display": "standalone",
+      "themeColor": "#FF4747"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт AliExpress. Откроется в новой вкладке — выберите регион и валюту." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить витрину AliExpress на экран «Домой» или рабочий стол." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "AliExpress поддерживает установку как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "tagline": "Короткие уроки языков в игровом формате",
+    "developer": "Duolingo",
+    "category": "education",
+    "rating": 4.7,
+    "reviews": 32900,
+    "popularity": 87,
+    "addedAt": "2026-09-30",
+    "updatedAt": "2026-12-09",
+    "tags": ["языки", "образование", "уроки", "тренажёр", "английский", "привычка"],
+    "icon": "apps/icons/duolingo.svg",
+    "accent": "#58CC02",
+    "description": [
+      "Duolingo превращает изучение языка в цепочку коротких упражнений. Перевод, аудирование и сборка фраз разбиты на небольшие порции, а серия дней и рейтинг друзей помогают не бросать занятия.",
+      "Веб-версия синхронизирует прогресс с мобильным приложением. Можно установить её как PWA и проходить урок в отдельном окне — например, за рабочим компьютером в обед."
+    ],
+    "features": [
+      { "title": "Короткие уроки", "text": "5–10 минут в день на лексику, грамматику и аудирование." },
+      { "title": "Игровые механики", "text": "Очки опыта, серия дней, лиги и достижения." },
+      { "title": "Десятки курсов", "text": "Английский, испанский, немецкий, французский и другие языки." },
+      { "title": "Повторение ошибок", "text": "Тренажёр возвращает слова, которые даются хуже всего." },
+      { "title": "Синхронизация", "text": "Прогресс переносится между телефоном и браузером." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Português"],
+    "ageRating": "6+",
+    "price": "Бесплатно, есть Super",
+    "screenshots": [
+      { "src": "apps/shots/duolingo-1.svg", "alt": "Duolingo: дерево уроков и серия дней" },
+      { "src": "apps/shots/duolingo-2.svg", "alt": "Duolingo: упражнение на перевод" },
+      { "src": "apps/shots/duolingo-3.svg", "alt": "Duolingo: профиль и достижения" }
+    ],
+    "originalUrl": "https://www.duolingo.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.duolingo.com/",
+      "scope": "https://www.duolingo.com/",
+      "display": "standalone",
+      "themeColor": "#58CC02"
+    },
+    "compatibility": {
+      "ios": "iOS 15+ · Safari 15+",
+      "android": "Android 9+ · Chrome 100+",
+      "desktop": "Chrome, Edge, Safari 15+, Firefox 100+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Duolingo. Откроется в новой вкладке — выберите курс и начните урок." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить Duolingo на экран «Домой» и заниматься с одного тапа." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Duolingo устанавливается как PWA. Подскажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "strava",
+    "name": "Strava",
+    "tagline": "Тренировки, маршруты и сообщество спортсменов",
+    "developer": "Strava",
+    "category": "health",
+    "rating": 4.6,
+    "reviews": 14700,
+    "popularity": 80,
+    "addedAt": "2026-10-08",
+    "updatedAt": "2026-12-05",
+    "tags": ["спорт", "бег", "велосипед", "маршруты", "тренировки", "сообщество"],
+    "icon": "apps/icons/strava.svg",
+    "accent": "#FC4C02",
+    "description": [
+      "Strava собирает пробежки, велопрогулки и другие тренировки в одной ленте. Карта маршрута, темп, пульс и отрезки помогают видеть прогресс, а сегменты добавляют соревновательный азарт.",
+      "Веб-версия удобна для анализа тренировок и планирования маршрутов на большом экране. Установленная PWA открывается в отдельном окне и показывает сводку активности без лишних вкладок."
+    ],
+    "features": [
+      { "title": "Карта маршрута", "text": "Трек с километровыми отметками и графиком высоты." },
+      { "title": "Сегменты", "text": "Сравнение своих результатов с другими участниками." },
+      { "title": "Аналитика", "text": "Темп, пульс, мощность и динамика за неделю или месяц." },
+      { "title": "Лента друзей", "text": "Поддержка комментариями и просмотр тренировок сообщества." },
+      { "title": "Планирование", "text": "Составление маршрутов и сохранение любимых мест." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "Italiano"],
+    "ageRating": "12+",
+    "price": "Бесплатно, есть подписка",
+    "screenshots": [
+      { "src": "apps/shots/strava-1.svg", "alt": "Strava: лента тренировок друзей" },
+      { "src": "apps/shots/strava-2.svg", "alt": "Strava: карта пробежки и графики" },
+      { "src": "apps/shots/strava-3.svg", "alt": "Strava: недельная сводка активности" }
+    ],
+    "originalUrl": "https://www.strava.com/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://www.strava.com/",
+      "scope": "https://www.strava.com/",
+      "display": "standalone",
+      "themeColor": "#FC4C02"
+    },
+    "compatibility": {
+      "ios": "iOS 16+ · Safari 16+",
+      "android": "Android 10+ · Chrome 110+",
+      "desktop": "Chrome, Edge, Safari 16.4+, Firefox 115+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальный сайт Strava. Откроется в новой вкладке — войдите в свой аккаунт." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как установить веб-версию Strava на экран «Домой» или рабочий стол." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "Strava поддерживает установку как PWA. Покажем, где нажать «Установить»." }
+    ]
+  },
+  {
+    "id": "2048",
+    "name": "2048",
+    "tagline": "Классическая головоломка, работает даже офлайн",
+    "developer": "Gabriele Cirulli",
+    "category": "games",
+    "rating": 4.9,
+    "reviews": 9600,
+    "popularity": 76,
+    "addedAt": "2026-11-06",
+    "updatedAt": "2026-11-24",
+    "tags": ["игры", "головоломка", "2048", "офлайн", "логика", "минимализм"],
+    "icon": "apps/icons/2048.svg",
+    "accent": "#EDC22E",
+    "description": [
+      "2048 — минималистичная головоломка, в которой нужно объединять одинаковые плитки и собрать число 2048. Правила осваиваются за минуту, но каждая партия затягивает всё сильнее.",
+      "Оригинальная веб-версия работает офлайн, сохраняет лучший результат в браузере и поддерживает управление свайпами на телефоне. Идеальный кандидат для установки на экран «Домой»: открывается мгновенно и не требует интернета."
+    ],
+    "features": [
+      { "title": "Правила за минуту", "text": "Сдвигайте плитки в четырёх направлениях и объединяйте одинаковые." },
+      { "title": "Свайпы", "text": "На телефоне управление жестами работает без задержек." },
+      { "title": "Лучший результат", "text": "Рекорд сохраняется локально в браузере." },
+      { "title": "Полный офлайн", "text": "Игра запускается без сети после первой загрузки." },
+      { "title": "Без рекламы и регистрации", "text": "Никаких аккаунтов, уведомлений и платежей." }
+    ],
+    "platforms": ["ios", "android", "desktop"],
+    "languages": ["Русский", "English", "Deutsch", "Español", "Français", "中文"],
+    "ageRating": "0+",
+    "price": "Бесплатно",
+    "screenshots": [
+      { "src": "apps/shots/2048-1.svg", "alt": "2048: игровое поле с плитками" },
+      { "src": "apps/shots/2048-2.svg", "alt": "2048: крупные плитки 1024 и 512" },
+      { "src": "apps/shots/2048-3.svg", "alt": "2048: экран победы с рекордом" }
+    ],
+    "originalUrl": "https://play2048.co/",
+    "pwa": {
+      "https": true,
+      "manifest": true,
+      "serviceWorker": true,
+      "startUrl": "https://play2048.co/",
+      "scope": "https://play2048.co/",
+      "display": "standalone",
+      "themeColor": "#FAF8EF"
+    },
+    "compatibility": {
+      "ios": "iOS 14+ · Safari 14+",
+      "android": "Android 8+ · Chrome 90+",
+      "desktop": "Chrome, Edge, Safari 14+, Firefox 90+"
+    },
+    "installationMethods": [
+      { "type": "original-pwa", "label": "Оригинальная PWA", "description": "Официальная игра на play2048.co. Откроется в новой вкладке — можно играть сразу." },
+      { "type": "guide", "label": "Пошаговая инструкция", "description": "Как добавить 2048 на экран «Домой», чтобы играть офлайн." },
+      { "type": "ios-profile", "label": "Профиль iOS (Web Clip)", "description": "Ярлык на экран «Домой» через профиль .mobileconfig. Это Web Clip, а не полноценная PWA." },
+      { "type": "standard-pwa", "label": "Установка из браузера", "description": "2048 устанавливается как PWA и работает офлайн. Покажем, где нажать «Установить»." }
+    ]
+  }
+]

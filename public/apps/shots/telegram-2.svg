@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <clipPath id="tipClip"><rect x="0" y="0" width="350" height="150" rx="28"/></clipPath>
+  </defs>
+  <rect width="390" height="844" fill="#0A0B0E"/>
+  <circle cx="374" cy="30" r="132" fill="rgba(42,171,238,0.08)"/>
+  
+  <g fill="#F5F5F7">
+    <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">9:41</text>
+    <g transform="translate(297 24)" fill="#F5F5F7">
+      <rect x="0" y="7" width="3" height="5" rx="1"/>
+      <rect x="5" y="5" width="3" height="7" rx="1"/>
+      <rect x="10" y="2.5" width="3" height="9.5" rx="1"/>
+      <rect x="15" y="0" width="3" height="12" rx="1"/>
+    </g>
+    <g transform="translate(326 24)" fill="none" stroke="#F5F5F7" stroke-width="1.7" stroke-linecap="round">
+      <path d="M0.8 4.4a10.6 10.6 0 0 1 15.4 0"/>
+      <path d="M3.6 7.4a6.8 6.8 0 0 1 9.8 0"/>
+      <circle cx="8.5" cy="10.8" r="1.4" fill="#F5F5F7" stroke="none"/>
+    </g>
+    <g transform="translate(352 24)">
+      <rect x="0" y="0.5" width="25" height="12" rx="3.8" fill="none" stroke="#F5F5F7" stroke-width="1.3" opacity=".5"/>
+      <rect x="2" y="2.5" width="18" height="8" rx="2" fill="#F5F5F7"/>
+      <rect x="26.5" y="4" width="2" height="5" rx="1" fill="#F5F5F7" opacity=".5"/>
+    </g>
+  </g>
+  <g transform="translate(22 62)">
+    <image x="0" y="0" width="36" height="36" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI1NCIgaGVpZ2h0PSIyNTQiIHJ4PSI1OCIgZmlsbD0iIzJBQUJFRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY0IDY0KSBzY2FsZSg1LjMzMzMpIiBmaWxsPSIjRkZGRkZGIj48cGF0aCBkPSJNMTEuOTQ0IDBBMTIgMTIgMCAwIDAgMCAxMmExMiAxMiAwIDAgMCAxMiAxMiAxMiAxMiAwIDAgMCAxMi0xMkExMiAxMiAwIDAgMCAxMiAwYTEyIDEyIDAgMCAwLS4wNTYgMHptNC45NjIgNy4yMjRjLjEtLjAwMi4zMjEuMDIzLjQ2NS4xNGEuNTA2LjUwNiAwIDAgMSAuMTcxLjMyNWMuMDE2LjA5My4wMzYuMzA2LjAyLjQ3Mi0uMTggMS44OTgtLjk2MiA2LjUwMi0xLjM2IDguNjI3LS4xNjguOS0uNDk5IDEuMjAxLS44MiAxLjIzLS42OTYuMDY1LTEuMjI1LS40Ni0xLjktLjkwMi0xLjA1Ni0uNjkzLTEuNjUzLTEuMTI0LTIuNjc4LTEuOC0xLjE4NS0uNzgtLjQxNy0xLjIxLjI1OC0xLjkxLjE3Ny0uMTg0IDMuMjQ3LTIuOTc3IDMuMzA3LTMuMjMuMDA3LS4wMzIuMDE0LS4xNS0uMDU2LS4yMTJzLS4xNzQtLjA0MS0uMjQ5LS4wMjRjLS4xMDYuMDI0LTEuNzkzIDEuMTQtNS4wNjEgMy4zNDUtLjQ4LjMzLS45MTMuNDktMS4zMDIuNDgtLjQyOC0uMDA4LTEuMjUyLS4yNDEtMS44NjUtLjQ0LS43NTItLjI0NS0xLjM0OS0uMzc0LTEuMjk3LS43ODkuMDI3LS4yMTYuMzI1LS40MzcuODkzLS42NjMgMy40OTgtMS41MjQgNS44My0yLjUyOSA2Ljk5OC0zLjAxNCAzLjMzMi0xLjM4NiA0LjAyNS0xLjYyNyA0LjQ3Ni0xLjYzNXoiLz48L2c+CiAgPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyNTMiIGhlaWdodD0iMjUzIiByeD0iNTcuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTIpIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8L3N2Zz4="/>
+    <text x="46" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F2F3F6">Telegram Web</text>
+    <g transform="translate(312 0)">
+      <rect width="36" height="36" rx="18" fill="#15171C" stroke="rgba(255,255,255,0.07)"/>
+      <circle cx="12" cy="18" r="1.6" fill="#A4AAB5"/>
+      <circle cx="18" cy="18" r="1.6" fill="#A4AAB5"/>
+      <circle cx="24" cy="18" r="1.6" fill="#A4AAB5"/>
+    </g>
+  </g>
+  <text x="22" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="790" letter-spacing="-0.9" fill="#F5F5F7">Все чаты рядом</text>
+  <text x="22" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#8C93A0">Мессенджер, который живёт в браузере</text>
+
+  <g transform="translate(20 244)">
+    <rect width="350" height="276" rx="28" fill="#14161B" stroke="rgba(255,255,255,0.06)"/>
+    <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="750" letter-spacing="1.2" fill="#858C99">ОБЗОР</text>
+    <text x="328" y="36" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="650" fill="#2AABEE">на этой неделе</text>
+
+    <g transform="translate(34 70)">
+      <circle cx="44" cy="44" r="37" fill="none" stroke="#252932" stroke-width="10"/>
+      <circle cx="44" cy="44" r="37" fill="none" stroke="#2AABEE" stroke-width="10" stroke-linecap="round" stroke-dasharray="166 233" transform="rotate(-90 44 44)"/>
+      <text x="44" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="780" fill="#F5F5F7">71%</text>
+    </g>
+    <text x="142" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F2F3F6">Папки</text>
+    <text x="142" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8C93A0">Личные диалоги, группы и</text><text x="142" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8C93A0">каналы в одном списке.</text>
+
+    <line x1="22" y1="182" x2="328" y2="182" stroke="rgba(255,255,255,0.07)"/>
+    <rect x="28" y="218" width="24" height="30" rx="9" fill="rgba(42,171,238,0.2)"/><rect x="71" y="202" width="24" height="46" rx="9" fill="rgba(42,171,238,0.2)"/><rect x="114" y="210" width="24" height="38" rx="9" fill="rgba(42,171,238,0.2)"/><rect x="157" y="190" width="24" height="58" rx="9" fill="rgba(42,171,238,0.2)"/><rect x="200" y="204" width="24" height="44" rx="9" fill="rgba(42,171,238,0.2)"/><rect x="243" y="180" width="24" height="68" rx="9" fill="#2AABEE"/><rect x="286" y="196" width="24" height="52" rx="9" fill="rgba(42,171,238,0.2)"/>
+    <text x="22" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6F7684">Пн</text>
+    <text x="194" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6F7684">Ср</text>
+    <text x="314" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="650" fill="#2AABEE">Вс</text>
+  </g>
+
+  <g transform="translate(20 538)">
+    <rect width="350" height="150" rx="28" fill="#2AABEE"/>
+    <g clip-path="url(#tipClip)">
+      <circle cx="304" cy="30" r="68" fill="rgba(255,255,255,0.1)"/>
+      <circle cx="304" cy="30" r="96" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+    </g>
+    <text x="22" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="760" letter-spacing="1.2" fill="rgba(255,255,255,0.78)">СОВЕТ</text>
+    <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="790" letter-spacing="-0.5" fill="#FFFFFF">Медиа и файлы</text>
+    <text x="22" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="rgba(255,255,255,0.78)">Просмотр фото, видео и документов без</text><text x="22" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="rgba(255,255,255,0.78)">скачивания.</text>
+    <circle cx="312" cy="114" r="20" fill="#FFFFFF"/>
+    <path d="M306 114h11m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#2AABEE" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(20 704)">
+    <rect width="350" height="44" rx="22" fill="#111318"/>
+    <circle cx="27" cy="22" r="10" fill="rgba(42,171,238,0.2)"/>
+    <path d="M22.5 22.5l3 3 5.5-6.5" fill="none" stroke="#2AABEE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#C9CDD5">Горячие клавиши</text>
+  </g>
+  <g transform="translate(20 764)">
+    <rect width="350" height="54" rx="27" fill="#15171C" stroke="rgba(255,255,255,0.07)"/>
+    <g transform="translate(66 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><path d="M10 3.5 3.5 8l6.5 4.5L16.5 8 10 3.5Z" fill="currentColor"/></g>
+        </g><g transform="translate(139 10)" fill="#2AABEE">
+          <rect x="-10" y="-2" width="40" height="34" rx="17" fill="rgba(42,171,238,0.16)"/>
+          <g transform="translate(0 0)"><rect x="4" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor"/><rect x="10.5" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="4" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="10.5" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".3"/></g>
+        </g><g transform="translate(212 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+        </g><g transform="translate(285 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><path d="M10 16.5S4 12.9 4 8.4A3.4 3.4 0 0 1 10 6a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.1-6 8.1Z" fill="currentColor"/></g>
+        </g>
+  </g>
+  <rect x="128" y="825" width="134" height="5" rx="2.5" fill="#F5F5F7" opacity=".86"/>
+</svg>

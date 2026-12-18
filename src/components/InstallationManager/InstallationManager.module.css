@@ -1,0 +1,663 @@
+.root {
+  padding-top: 10px;
+}
+
+/* ---------- Общие элементы ---------- */
+
+.eyebrow {
+  margin: 0 0 3px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.honestNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.honestNote svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--text-2);
+}
+
+.honestNote p {
+  margin: 0;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  height: 34px;
+  margin-left: -8px;
+  padding: 0 10px 0 4px;
+  border-radius: var(--pill);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  transition: background 0.18s ease;
+}
+
+.backLink:hover {
+  background: var(--accent-soft);
+}
+
+.backLink:active {
+  transform: scale(0.97);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0 12px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 760;
+  letter-spacing: -0.02em;
+}
+
+.sectionTitle svg {
+  color: var(--accent);
+}
+
+/* ---------- MethodsView ---------- */
+
+.appHead {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 2px 44px 0 0;
+}
+
+.appHeadText {
+  min-width: 0;
+}
+
+.appTitle {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.appDeveloper {
+  margin: 3px 0 0;
+  color: var(--text-2);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.deviceBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-top: 18px;
+  padding: 10px 14px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.deviceName {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.deviceName svg {
+  color: var(--accent);
+}
+
+.deviceNote {
+  color: var(--text-3);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.lead {
+  margin: 14px 2px 16px;
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.methodList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.methodCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.methodCard:hover {
+  background: var(--surface-2);
+}
+
+.methodCard:active {
+  transform: scale(0.985);
+}
+
+.methodRecommended {
+  border-color: rgba(10, 132, 255, 0.42);
+  background: linear-gradient(0deg, var(--accent-soft), var(--accent-soft)), var(--surface);
+}
+
+.methodIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.methodBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
+.methodTitleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.methodTitle {
+  font-size: 15.5px;
+  font-weight: 720;
+  letter-spacing: -0.015em;
+}
+
+.recommendedBadge {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: var(--pill);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 10.5px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.methodHint {
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.methodDescription {
+  margin-top: 3px;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.methodTrailing {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 26px;
+  height: 44px;
+  color: var(--text-3);
+}
+
+.methodRecommended .methodTrailing {
+  color: var(--accent);
+}
+
+/* ---------- ProfileView ---------- */
+
+.profileHead {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+  padding-right: 40px;
+}
+
+.profileHeadText {
+  min-width: 0;
+}
+
+.profileTitle {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.domainLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 3px;
+  color: var(--accent);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.domainLink:hover {
+  text-decoration: underline;
+}
+
+.warningCard,
+.noticeWarning,
+.noticeInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 14px 15px;
+  border-radius: var(--radius-lg);
+}
+
+.warningCard,
+.noticeWarning {
+  border: 1px solid rgba(255, 159, 10, 0.32);
+  background: var(--warning-soft);
+}
+
+.noticeInfo {
+  border: 1px solid var(--separator);
+  background: var(--info-soft);
+}
+
+.warningIcon,
+.noticeIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: rgba(255, 159, 10, 0.18);
+  color: var(--orange);
+}
+
+.noticeInfo .noticeIcon {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.warningTitle,
+.noticeTitle {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 740;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.warningText,
+.noticeText {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.panel {
+  margin-top: 16px;
+  padding: 15px 16px 6px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.panelTitle {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-2);
+  letter-spacing: 0.02em;
+}
+
+.kvList {
+  margin: 0;
+}
+
+.kvList > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--separator);
+}
+
+.kvList dt {
+  flex: none;
+  color: var(--text-2);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.kvList dd {
+  min-width: 0;
+  color: var(--text);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.kvList code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.breakAnywhere {
+  overflow-wrap: anywhere;
+}
+
+.profileSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profileStep {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding-bottom: 18px;
+}
+
+.profileStep:last-child {
+  padding-bottom: 0;
+}
+
+.profileStep:not(:last-child)::before {
+  position: absolute;
+  top: 30px;
+  left: 13px;
+  width: 1.5px;
+  height: calc(100% - 34px);
+  background: var(--separator-strong);
+  content: '';
+}
+
+.stepNumber {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.profileStepTitle {
+  margin: 2px 0 3px;
+  font-size: 15px;
+  font-weight: 680;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.profileStepText {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.actionStack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 50px;
+  padding: 0 18px;
+  border-radius: var(--pill);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  transition:
+    background 0.18s ease,
+    transform 0.18s ease,
+    opacity 0.18s ease;
+}
+
+.primaryButton {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.primaryButton:hover {
+  background: var(--accent-hover);
+}
+
+.primaryButton:active,
+.secondaryButton:active {
+  transform: scale(0.98);
+}
+
+.primaryButton:disabled {
+  opacity: 0.7;
+}
+
+.secondaryButton {
+  border: 1px solid var(--separator);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.secondaryButton:hover {
+  background: var(--surface-2);
+}
+
+.spinner {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.successNote {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid rgba(48, 209, 88, 0.28);
+  border-radius: var(--radius-md);
+  background: var(--success-soft);
+  color: var(--green);
+}
+
+.successNote svg {
+  flex: none;
+}
+
+.successNote div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.successNote strong {
+  overflow: hidden;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.successNote span {
+  color: var(--text-2);
+  font-size: 12px;
+}
+
+/* ---------- GuideView ---------- */
+
+.guideHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+  padding-right: 36px;
+}
+
+.guideHeadText {
+  min-width: 0;
+}
+
+.guideTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 790;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.guideIntro {
+  margin: 14px 2px 0;
+  color: var(--text-2);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.linkCard {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 16px;
+  padding: 11px 12px 11px 14px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.linkCardIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.linkCardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.linkCardLabel {
+  color: var(--text-3);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.linkCardUrl {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copyButton {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--accent);
+  transition:
+    background 0.18s ease,
+    transform 0.18s ease;
+}
+
+.copyButton:hover {
+  background: var(--surface-3);
+}
+
+.copyButton:active {
+  transform: scale(0.93);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}

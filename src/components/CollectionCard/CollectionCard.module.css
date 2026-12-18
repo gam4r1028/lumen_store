@@ -1,0 +1,129 @@
+.card {
+  flex: none;
+  width: 268px;
+  scroll-snap-align: start;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 26px;
+  background: var(--art-bg);
+  color: var(--art-ink);
+}
+
+.link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 214px;
+  padding: 17px 17px 15px;
+  overflow: hidden;
+  border-radius: 25px;
+  isolation: isolate;
+}
+
+.link:active {
+  opacity: 0.93;
+}
+
+.orb {
+  position: absolute;
+  top: -44px;
+  right: -44px;
+  z-index: -1;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: var(--art-glow);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.eyebrow {
+  color: var(--art-accent);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.readTime {
+  color: var(--art-ink);
+  font-size: 11.5px;
+  font-weight: 600;
+  opacity: 0.55;
+}
+
+.kicker {
+  margin: 14px 0 2px;
+  color: var(--art-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.62;
+}
+
+.title {
+  margin: 0;
+  color: var(--art-ink);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+}
+
+.subtitle {
+  display: -webkit-box;
+  margin: 7px 0 0;
+  overflow: hidden;
+  color: var(--art-ink);
+  font-size: 12.5px;
+  font-weight: 450;
+  line-height: 1.42;
+  opacity: 0.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  padding-left: 8px;
+}
+
+.iconItem {
+  margin-left: -8px;
+  border-radius: 9px;
+  box-shadow: 0 0 0 2px var(--art-bg);
+}
+
+.iconItem > span {
+  box-shadow: none;
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--art-ink);
+  transition: transform 0.2s var(--ease-ios);
+}
+
+.link:hover .arrow {
+  transform: rotate(45deg);
+}

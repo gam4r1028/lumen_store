@@ -1,0 +1,265 @@
+.root {
+  margin-top: 2px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.toolButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  max-width: 100%;
+  padding: 0 13px;
+  border: 1px solid var(--chip-border);
+  border-radius: var(--pill);
+  background: var(--chip-bg);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 620;
+  letter-spacing: -0.005em;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.16s ease;
+}
+
+.toolButton:hover {
+  color: var(--text);
+}
+
+.toolButton:active {
+  transform: scale(0.96);
+}
+
+.toolButton[data-active] {
+  border-color: rgba(10, 132, 255, 0.4);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.toolButton svg {
+  flex: none;
+}
+
+.toolText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.toolDot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 0 4px;
+}
+
+.counter {
+  color: var(--text-3);
+  font-size: 12.5px;
+  font-weight: 550;
+  text-align: center;
+}
+
+.moreButton {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 1px solid var(--separator);
+  border-radius: var(--pill);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 680;
+  transition:
+    background 0.18s ease,
+    transform 0.16s ease;
+}
+
+.moreButton:hover {
+  background: var(--surface-2);
+}
+
+.moreButton:active {
+  transform: scale(0.985);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 20px 30px;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  text-align: center;
+}
+
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.emptyTitle {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 740;
+  letter-spacing: -0.02em;
+}
+
+.emptyText {
+  max-width: 32ch;
+  margin: 0;
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.emptyButton {
+  min-height: 42px;
+  margin-top: 16px;
+  padding: 0 20px;
+  border-radius: var(--pill);
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 14.5px;
+  font-weight: 680;
+  transition:
+    background 0.18s ease,
+    transform 0.16s ease;
+}
+
+.emptyButton:hover {
+  background: var(--accent-hover);
+}
+
+.emptyButton:active {
+  transform: scale(0.96);
+}
+
+/* ---------- PickerSheet ---------- */
+
+.picker {
+  padding-top: 8px;
+}
+
+.pickerTitle {
+  margin: 0 40px 4px 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.pickerCaption {
+  margin: 0 0 14px;
+  color: var(--text-2);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+.pickerList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pickerOption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  text-align: left;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.16s ease;
+}
+
+.pickerOption:hover {
+  background: var(--surface-2);
+}
+
+.pickerOption:active {
+  transform: scale(0.985);
+}
+
+.pickerSelected {
+  border-color: rgba(10, 132, 255, 0.45);
+  background: linear-gradient(0deg, var(--accent-soft), var(--accent-soft)), var(--surface);
+}
+
+.pickerText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
+.pickerLabel {
+  color: var(--text);
+  font-size: 15.5px;
+  font-weight: 680;
+  letter-spacing: -0.012em;
+}
+
+.pickerSelected .pickerLabel {
+  color: var(--accent);
+}
+
+.pickerDescription {
+  color: var(--text-2);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.pickerMark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 1.5px solid var(--separator-strong);
+  border-radius: 50%;
+  color: var(--accent-contrast);
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.pickerMarkOn {
+  border-color: var(--accent);
+  background: var(--accent);
+}

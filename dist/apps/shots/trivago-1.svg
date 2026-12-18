@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <clipPath id="heroClip"><rect x="0" y="0" width="350" height="198" rx="30"/></clipPath>
+  </defs>
+  <rect width="390" height="844" fill="#0A0B0E"/>
+  
+  <g fill="#F5F5F7">
+    <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">9:41</text>
+    <g transform="translate(297 24)" fill="#F5F5F7">
+      <rect x="0" y="7" width="3" height="5" rx="1"/>
+      <rect x="5" y="5" width="3" height="7" rx="1"/>
+      <rect x="10" y="2.5" width="3" height="9.5" rx="1"/>
+      <rect x="15" y="0" width="3" height="12" rx="1"/>
+    </g>
+    <g transform="translate(326 24)" fill="none" stroke="#F5F5F7" stroke-width="1.7" stroke-linecap="round">
+      <path d="M0.8 4.4a10.6 10.6 0 0 1 15.4 0"/>
+      <path d="M3.6 7.4a6.8 6.8 0 0 1 9.8 0"/>
+      <circle cx="8.5" cy="10.8" r="1.4" fill="#F5F5F7" stroke="none"/>
+    </g>
+    <g transform="translate(352 24)">
+      <rect x="0" y="0.5" width="25" height="12" rx="3.8" fill="none" stroke="#F5F5F7" stroke-width="1.3" opacity=".5"/>
+      <rect x="2" y="2.5" width="18" height="8" rx="2" fill="#F5F5F7"/>
+      <rect x="26.5" y="4" width="2" height="5" rx="1" fill="#F5F5F7" opacity=".5"/>
+    </g>
+  </g>
+  <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#E30613">ПРИЛОЖЕНИЕ</text>
+  <image x="22" y="102" width="54" height="54" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI1NCIgaGVpZ2h0PSIyNTQiIHJ4PSI1OCIgZmlsbD0iI0UzMDYxMyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY0IDY0KSBzY2FsZSg1LjMzMzMpIiBmaWxsPSIjRkZGRkZGIj48cGF0aCBkPSJNNy44MTEyIDBhLjI1MzcuMjUzNyAwIDAgMC0uMTMzNi4wNDE2TDIuODMxMSAzLjE4MDRhLjQyNjUuNDI2NSAwIDAgMC0uMTk0Ny4zNTc5djkuMjg1YzAgLjE0MS4xMTQ0LjI1NTQuMjU1NS4yNTU0aDUuMTgwOGwxMC4zNTgtNS43Mjc0YS40MjYzLjQyNjMgMCAwIDAgLjIyLS4zNzMyVjEuNjc3NGMwLS4xOTQ5LS4yMDkyLS4zMTgyLS4zNzk3LS4yMjM5TDguMDcyNyA3LjA5MjNWLjI1NjNjMC0uMTUyMS0uMTI2NS0uMjU4OS0uMjYxNS0uMjU2M3ptLjAxNzIgMTQuNzA3Mi00LjkzMDcuMDAwMmMtLjE0NTcgMC0uMjYwNy4xMjE2LS4yNTU1LjI2NzJDMi44MjIgMTkuOTg5NiA2Ljk0NDUgMjQgMTIuMDAzMiAyNGM1LjA1OSAwIDkuMTgtNC4wMSA5LjM2MDItOS4wMjQ2LjAwNTMtLjE0NjEtLjExMDItLjI2ODItLjI1NjQtLjI2ODJoLTQuOTMxOWMtLjEzMTIgMC0uMjQ0Mi4xMDczLS4yNTQ1LjIzOC0uMTU5MiAyLjAyNS0xLjg1MTcgMy42MTg1LTMuOTE3MyAzLjYxODUtMi40Nzg0IDAtMy40ODA2LTIuMTA0Ni0zLjQ4MDgtMi4xMDUtLjMxOTctLjYwMjUtLjQxMjktMS4xODk4LS40Mzk0LTEuNTE4M2EuMjU1LjI1NSAwIDAgMC0uMjU0Ny0uMjMzMloiLz48L2c+CiAgPHJlY3QgeD0iMS41IiB5PSIxLjUiIHdpZHRoPSIyNTMiIGhlaWdodD0iMjUzIiByeD0iNTcuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTIpIiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8L3N2Zz4="/>
+  <text x="90" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="760" letter-spacing="-0.6" fill="#F5F5F7">Trivago</text>
+  <text x="90" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#969CA8">Сравнение цен на отели и жильё</text>
+  <g transform="translate(314 104)">
+    <rect width="54" height="28" rx="14" fill="rgba(227,6,19,0.16)"/>
+    <text x="27" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="750" letter-spacing="0.4" fill="#E30613">PWA</text>
+  </g>
+
+  <g transform="translate(20 182)">
+    <rect width="350" height="198" rx="30" fill="#E30613"/>
+    <g clip-path="url(#heroClip)">
+      <circle cx="303" cy="28" r="64" fill="rgba(255,255,255,0.16)"/>
+      <circle cx="303" cy="28" r="94" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+      <circle cx="322" cy="140" r="38" fill="rgba(255,255,255,0.1)"/>
+    </g>
+    <rect x="22" y="22" width="148" height="26" rx="13" fill="rgba(255,255,255,0.14)"/>
+    <text x="36" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="750" letter-spacing="1.2" fill="#FFFFFF">ВОЗМОЖНОСТЬ</text>
+    <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.7" fill="#FFFFFF">Сравнение цен</text>
+    <text x="22" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="rgba(255,255,255,0.8)">Предложения разных площадок для одного и того…</text>
+    <rect x="22" y="158" width="102" height="28" rx="14" fill="#FFFFFF"/>
+    <text x="73" y="176.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="750" fill="#E30613">Открыть →</text>
+  </g>
+
+  <text x="22" y="418" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="760" letter-spacing="-0.4" fill="#F5F5F7">Сегодня</text>
+  <text x="366" y="418" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="650" fill="#E30613">Все</text>
+
+  <g transform="translate(20 438)">
+        <rect width="350" height="72" rx="22" fill="#15171C" stroke="rgba(255,255,255,0.055)"/>
+        <rect x="14" y="15" width="42" height="42" rx="14" fill="rgba(227,6,19,0.18)"/>
+        <circle cx="35" cy="36" r="8" fill="none" stroke="#E30613" stroke-width="3"/>
+        <path d="M31 36l3 3 5.5-6" fill="none" stroke="#E30613" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="680" fill="#F2F3F6">Карта</text>
+        <text x="70" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8C93A0">Отели на карте с ценой и рейтингом рядом.</text>
+        <path d="M330 31l5 5-5 5" fill="none" stroke="#5F6674" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g><g transform="translate(20 520)">
+        <rect width="350" height="72" rx="22" fill="#15171C" stroke="rgba(255,255,255,0.055)"/>
+        <rect x="14" y="15" width="42" height="42" rx="14" fill="rgba(227,6,19,0.18)"/>
+        <circle cx="35" cy="36" r="8" fill="none" stroke="#E30613" stroke-width="3"/>
+        <path d="M31 36l3 3 5.5-6" fill="none" stroke="#E30613" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="680" fill="#F2F3F6">Умные фильтры</text>
+        <text x="70" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8C93A0">Завтрак, парковка, бассейн, отмена и други…</text>
+        <path d="M330 31l5 5-5 5" fill="none" stroke="#5F6674" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g><g transform="translate(20 602)">
+        <rect width="350" height="72" rx="22" fill="#15171C" stroke="rgba(255,255,255,0.055)"/>
+        <rect x="14" y="15" width="42" height="42" rx="14" fill="rgba(227,6,19,0.18)"/>
+        <circle cx="35" cy="36" r="8" fill="none" stroke="#E30613" stroke-width="3"/>
+        <path d="M31 36l3 3 5.5-6" fill="none" stroke="#E30613" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="70" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="680" fill="#F2F3F6">Отзывы</text>
+        <text x="70" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8C93A0">Агрегированные оценки гостей по категориям.</text>
+        <path d="M330 31l5 5-5 5" fill="none" stroke="#5F6674" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+  <g transform="translate(20 700)">
+    <rect width="350" height="46" rx="23" fill="#111318"/>
+    <circle cx="28" cy="23" r="11" fill="rgba(227,6,19,0.2)"/>
+    <path d="M23.5 23.5l3 3 5.5-6.5" fill="none" stroke="#E30613" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#C9CDD5">путешествия · отели · жильё</text>
+  </g>
+  <g transform="translate(20 764)">
+    <rect width="350" height="54" rx="27" fill="#15171C" stroke="rgba(255,255,255,0.07)"/>
+    <g transform="translate(66 10)" fill="#E30613">
+          <rect x="-10" y="-2" width="40" height="34" rx="17" fill="rgba(227,6,19,0.16)"/>
+          <g transform="translate(0 0)"><path d="M10 3.5 3.5 8l6.5 4.5L16.5 8 10 3.5Z" fill="currentColor"/></g>
+        </g><g transform="translate(139 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><rect x="4" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor"/><rect x="10.5" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="4" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="10.5" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".3"/></g>
+        </g><g transform="translate(212 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+        </g><g transform="translate(285 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><path d="M10 16.5S4 12.9 4 8.4A3.4 3.4 0 0 1 10 6a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.1-6 8.1Z" fill="currentColor"/></g>
+        </g>
+  </g>
+  <rect x="128" y="825" width="134" height="5" rx="2.5" fill="#F5F5F7" opacity=".86"/>
+</svg>

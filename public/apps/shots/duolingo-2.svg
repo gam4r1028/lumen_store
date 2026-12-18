@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <clipPath id="tipClip"><rect x="0" y="0" width="350" height="150" rx="28"/></clipPath>
+  </defs>
+  <rect width="390" height="844" fill="#0A0B0E"/>
+  <circle cx="374" cy="30" r="132" fill="rgba(88,204,2,0.08)"/>
+  
+  <g fill="#F5F5F7">
+    <text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700">9:41</text>
+    <g transform="translate(297 24)" fill="#F5F5F7">
+      <rect x="0" y="7" width="3" height="5" rx="1"/>
+      <rect x="5" y="5" width="3" height="7" rx="1"/>
+      <rect x="10" y="2.5" width="3" height="9.5" rx="1"/>
+      <rect x="15" y="0" width="3" height="12" rx="1"/>
+    </g>
+    <g transform="translate(326 24)" fill="none" stroke="#F5F5F7" stroke-width="1.7" stroke-linecap="round">
+      <path d="M0.8 4.4a10.6 10.6 0 0 1 15.4 0"/>
+      <path d="M3.6 7.4a6.8 6.8 0 0 1 9.8 0"/>
+      <circle cx="8.5" cy="10.8" r="1.4" fill="#F5F5F7" stroke="none"/>
+    </g>
+    <g transform="translate(352 24)">
+      <rect x="0" y="0.5" width="25" height="12" rx="3.8" fill="none" stroke="#F5F5F7" stroke-width="1.3" opacity=".5"/>
+      <rect x="2" y="2.5" width="18" height="8" rx="2" fill="#F5F5F7"/>
+      <rect x="26.5" y="4" width="2" height="5" rx="1" fill="#F5F5F7" opacity=".5"/>
+    </g>
+  </g>
+  <g transform="translate(22 62)">
+    <image x="0" y="0" width="36" height="36" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjI1NCIgaGVpZ2h0PSIyNTQiIHJ4PSI1OCIgZmlsbD0iIzU4Q0MwMiIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY0IDY0KSBzY2FsZSg1LjMzMzMpIiBmaWxsPSIjRkZGRkZGIj48cGF0aCBkPSJNMTQuNDg0IDE4LjIxM2MxLjE0MiAxLjAzMyAyLjY1NyAxLjY2MiA0LjMxNiAxLjY2MmwuMjk0LS4wMDFjMS45ODUtLjAzOCAzLjc0OS0uOTc2IDQuOTA1LTIuNDIydjEuOThjMCAyLjUyMi0yLjA0MyA0LjU2OC00LjU2NyA0LjU2OEg0LjU2OUMyLjA0NSAyMy45OTguMDAyIDIxLjk1NC4wMDIgMTkuNDN2LTEuOTJjMS4xODEgMS40NDMgMi45NzYgMi4zNjUgNC45ODUgMi4zNjVsLjM1LS4wMDFjMS42MS0uMDI3IDMuMDc2LS42NDYgNC4xOTEtMS42NDguNTU1Ljc2NCAxLjQ1NiAxLjI2IDIuNDczIDEuMjYgMS4wMjMgMCAxLjkyOC0uNTAyIDIuNDgzLTEuMjczem0tNS4zNDktLjk5NmMtLjk4OSAxLjAyMi0yLjM3NSAxLjY1OC0zLjkwOSAxLjY1OGgtLjIzOWMtMi4yMjkgMC00LjE0Ni0xLjM0My00Ljk4Ny0zLjI2MnYtNy4xNmMuMjgxLS42NC42OC0xLjIxNiAxLjE2OS0xLjY5OS0uMDM1LS43MzEuMTMyLTEuNDY5LjUxMS0yLjEyOC4yNTYtLjQ0Ljg2Ny0uNTA0IDEuMjEtLjEyNGwuNzY2Ljg1MWMuMDA3LS4wMDMuMDE0LS4wMDMuMDIxLS4wMDUtLjA5OC0uNzguMDM3LTEuNTg3LjQxOS0yLjMwOC4yNC0uNDUuNzU3LS41MyAxLjExNC0uMTY0IDAgMCAzLjkzOSAzLjk3OSA0LjAzNSA0LjA4NCAxLjU0MiAxLjM0OCA0LjA2NiAxLjI4NyA1LjY4Ni0uMTguMDAyLS4wMDMuMDA3LS4wMDUuMDA5LS4wMDcuMDQyLS4wNDIgMy44NTUtMy45IDMuODU1LTMuOS4zMzYxLS4zNDUxLjg2MTktLjMxMDEgMS4xMTMuMTY0LjM4NS43MjQuNTE4IDEuNTM1LjQxNyAyLjMyLjAwMi4wMDEuMDAzLjAwMS4wMDQuMDAybC4wMDcuMDAyYy4wMDEgMCAuMDAyIDAgLjAwMy4wMDFsLjc3Ni0uODZjLjM0Mi0uMzguOTU0LS4zMTYgMS4yMDcuMTI0LjM4Ny42NzMuNTUzIDEuNDI3LjUwOSAyLjE3My40OTYuNTAxLjg5NyAxLjA5OSAxLjE2OSAxLjc2MnY2Ljk0MWMtLjgxNiAxLjk3OC0yLjc2MSAzLjM3My01LjAzMiAzLjM3M0gxOC44Yy0xLjU0NyAwLTIuOTQ1LS42NDgtMy45MzYtMS42ODZhLjgzODYuODM4NiAwIDAgMC0uMDA5LS4wNjdjLjMxMy0uMDE3LjUyOC0uMTYyLjY4OC0uMzMuMTUyLS4xNi4yOTktLjM5Ny4yOTktLjc3NiAwIDAtLjAyMi0uMzEyLS4wMjQtLjMyNC42OTMuNzY3IDEuNjk2IDEuMjQ5IDIuODExIDEuMjQ5IDIuMDkyIDAgMy43ODctMS42OTYgMy43ODctMy43ODd2LTIuMjQzYzAtMi4wOTItMS42OTctMy43ODctMy43ODctMy43ODctMi4wOTMgMC0zLjc4NyAxLjY5NS0zLjc4NyAzLjc4N3YyLjI0M2MwIC4yNjYuMDI3LjUyNi4wNzkuNzc2LS43MTItLjc4NC0xLjc0NC0xLjI3OC0yLjg0Mi0xLjI3OC0xLjIzOSAwLTIuMzM5LjUyMy0zLjA2NCAxLjM1NS4wNjMtLjI3NC4wOTctLjU2LjA5Ny0uODUzdi0yLjI0M2MwLTIuMDkyLTEuNjk3LTMuNzg3LTMuNzg4LTMuNzg3LTIuMDkgMC0zLjc4NyAxLjY5NS0zLjc4NyAzLjc4N3YyLjI0M2MwIDIuMDkzIDEuNjk3IDMuNzg3IDMuNzg3IDMuNzg3IDEuMTUxIDAgMi4xODItLjUxMyAyLjg3Ni0xLjMyMi0uMDA4LjAzNS0uMDM5LjM5NS0uMDM5LjM5NSAwIC4zNzguMTQ3LjYxNi4yOTguNzc1LjE2LjE2OC4zNzQuMzEyLjY4OC4zMzFhLjc3ODMuNzc4MyAwIDAgMC0uMDEyLjA5N3ptLjk5Ny4wNzNjLjcyOS4xMzEgMS43MzMuMzA1IDEuNzkyLjMwNWguMTU3Yy4wNTkgMCAxLjc4OS0uMzAzIDEuNzg5LS4zMDMtLjMyNy43MDUtMS4wNDEgMS4xOTQtMS44NjkgMS4xOTQtLjgyOSAwLTEuNTQzLS40OS0xLjg2OS0xLjE5NnptLS45NzEtMS4zNzljLjI0Ni0xLjMxMyAxLjQ2Mi0yLjI1OSAyLjkxOC0yLjI1OSAxLjMyNCAwIDIuNTIxLjk3IDIuNzYzIDIuMjU5di4xMDVjMCAuMDgyLS4wMjkuMTE1LS4xMDMuMTA2bC0yLjY1OC40NzNoLS4xNTdsLTIuNjYtLjQ3NmMtLjA3NS4wMS0uMTAzLS4wMjMtLjEwMy0uMTA1Wm04LjAyMy02LjM5MmMuMjU1LS4xNC41NDktLjIyLjg2MS0uMjIuOTkyIDAgMS43OTguODA0IDEuNzk4IDEuNzk4djEuOTE5YzAgLjk5MS0uODA0IDEuNzk3LTEuNzk4IDEuNzk3LS45OTEgMC0xLjc5Ny0uODAzLTEuNzk3LTEuNzk3di0xLjU0MmMuMDM0LjAwMy4wNjguMDA1LjEwMy4wMDUuNjQgMCAxLjE2LS41MTggMS4xNi0xLjE1NiAwLS4zMTItLjEyNS0uNTk2LS4zMjctLjgwNHpNNS4xNjIgOS40NjFjLjIyNy0uMTA0LjQ4LS4xNjIuNzQ2LS4xNjIuOTkxIDAgMS43OTguODA0IDEuNzk4IDEuNzk4djEuOTE5YzAgLjk5MS0uODA0IDEuNzk3LTEuNzk4IDEuNzk3LS45OTEgMC0xLjc5Ny0uODAzLTEuNzk3LTEuNzk3di0xLjU3MWMuMDg5LjAyMi4xODIuMDM0LjI3OC4wMzQuNjQxIDAgMS4xNi0uNTE4IDEuMTYtMS4xNTYgMC0uMzQyLS4xNDktLjY1LS4zODctLjg2MlpNLjAwMiA2LjU1NFY0LjU2OEMuMDAyIDIuMDQ0IDIuMDQ1IDAgNC41NjkgMGgxNC44NjVjMi41MjIgMCA0LjU2NSAyLjA0NCA0LjU2NSA0LjU2OHYyLjA0MWE1LjE4NDcgNS4xODQ3IDAgMCAwLS4xNjQtLjE5NyA0Ljg1OTIgNC44NTkyIDAgMCAwLS42NDYtMi4yODRjLS40MzMtLjc1NC0xLjMxNS0xLjAzNy0yLjA3LS43ODZhNC43ODUgNC43ODUgMCAwIDAtLjMyNy0uNzc0aC0uMDAxYy0uMjg3LS41NC0uNzU4LS44MzUtMS4yNDgtLjkwOC0uNDkzLS4wNzMtMS4wMzMuMDcyLTEuNDY0LjUxNWwtMy44MiAzLjg2NGMtMS4yMjYgMS4xMS0zLjEyNyAxLjE5OS00LjMxMy4yMDUtLjEwMy0uMTA5LTQuMDI1LTQuMDcxLTQuMDI1LTQuMDcxLS40MjctLjQzOC0uOTY2LS41ODQtMS40Ni0uNTEtLjQ4OS4wNzMtLjk2MS4zNjctMS4yNDguOTA3di4wMDJjLS4xMzMuMjUtLjI0MS41MDgtLjMyNy43NzEtLjc1My0uMjUyLTEuNjM1LjAyOS0yLjA3MS43ODIgMCAwLS4wMDEuMDAxLS4wMDEuMDAyLS40LjY5NC0uNjEzIDEuNDU5LS42NDUgMi4yMy0uMDU3LjA2NS0uMTEzLjEzLS4xNjcuMTk3eiIvPjwvZz4KICA8cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9IjI1MyIgaGVpZ2h0PSIyNTMiIHJ4PSI1Ny41IiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4xMikiIHN0cm9rZS13aWR0aD0iMS41Ii8+Cjwvc3ZnPg=="/>
+    <text x="46" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F2F3F6">Duolingo</text>
+    <g transform="translate(312 0)">
+      <rect width="36" height="36" rx="18" fill="#15171C" stroke="rgba(255,255,255,0.07)"/>
+      <circle cx="12" cy="18" r="1.6" fill="#A4AAB5"/>
+      <circle cx="18" cy="18" r="1.6" fill="#A4AAB5"/>
+      <circle cx="24" cy="18" r="1.6" fill="#A4AAB5"/>
+    </g>
+  </g>
+  <text x="22" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="790" letter-spacing="-0.9" fill="#F5F5F7">Короткие уроки</text>
+  <text x="22" y="183" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#8C93A0">Короткие уроки языков в игровом формате</text>
+
+  <g transform="translate(20 244)">
+    <rect width="350" height="276" rx="28" fill="#14161B" stroke="rgba(255,255,255,0.06)"/>
+    <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="750" letter-spacing="1.2" fill="#858C99">ОБЗОР</text>
+    <text x="328" y="36" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="650" fill="#58CC02">на этой неделе</text>
+
+    <g transform="translate(34 70)">
+      <circle cx="44" cy="44" r="37" fill="none" stroke="#252932" stroke-width="10"/>
+      <circle cx="44" cy="44" r="37" fill="none" stroke="#58CC02" stroke-width="10" stroke-linecap="round" stroke-dasharray="166 233" transform="rotate(-90 44 44)"/>
+      <text x="44" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="780" fill="#F5F5F7">71%</text>
+    </g>
+    <text x="142" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F2F3F6">Десятки курсов</text>
+    <text x="142" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8C93A0">5–10 минут в день на лексику,</text><text x="142" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8C93A0">грамматику и аудирование.</text>
+
+    <line x1="22" y1="182" x2="328" y2="182" stroke="rgba(255,255,255,0.07)"/>
+    <rect x="28" y="218" width="24" height="30" rx="9" fill="rgba(88,204,2,0.2)"/><rect x="71" y="202" width="24" height="46" rx="9" fill="rgba(88,204,2,0.2)"/><rect x="114" y="210" width="24" height="38" rx="9" fill="rgba(88,204,2,0.2)"/><rect x="157" y="190" width="24" height="58" rx="9" fill="rgba(88,204,2,0.2)"/><rect x="200" y="204" width="24" height="44" rx="9" fill="rgba(88,204,2,0.2)"/><rect x="243" y="180" width="24" height="68" rx="9" fill="#58CC02"/><rect x="286" y="196" width="24" height="52" rx="9" fill="rgba(88,204,2,0.2)"/>
+    <text x="22" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6F7684">Пн</text>
+    <text x="194" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6F7684">Ср</text>
+    <text x="314" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="650" fill="#58CC02">Вс</text>
+  </g>
+
+  <g transform="translate(20 538)">
+    <rect width="350" height="150" rx="28" fill="#58CC02"/>
+    <g clip-path="url(#tipClip)">
+      <circle cx="304" cy="30" r="68" fill="rgba(255,255,255,0.1)"/>
+      <circle cx="304" cy="30" r="96" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+    </g>
+    <text x="22" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="760" letter-spacing="1.2" fill="rgba(255,255,255,0.78)">СОВЕТ</text>
+    <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="790" letter-spacing="-0.5" fill="#FFFFFF">Игровые механики</text>
+    <text x="22" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="rgba(255,255,255,0.78)">Очки опыта, серия дней, лиги и достижения.</text>
+    <circle cx="312" cy="114" r="20" fill="#FFFFFF"/>
+    <path d="M306 114h11m-4.5-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#58CC02" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(20 704)">
+    <rect width="350" height="44" rx="22" fill="#111318"/>
+    <circle cx="27" cy="22" r="10" fill="rgba(88,204,2,0.2)"/>
+    <path d="M22.5 22.5l3 3 5.5-6.5" fill="none" stroke="#58CC02" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#C9CDD5">Синхронизация</text>
+  </g>
+  <g transform="translate(20 764)">
+    <rect width="350" height="54" rx="27" fill="#15171C" stroke="rgba(255,255,255,0.07)"/>
+    <g transform="translate(66 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><path d="M10 3.5 3.5 8l6.5 4.5L16.5 8 10 3.5Z" fill="currentColor"/></g>
+        </g><g transform="translate(139 10)" fill="#58CC02">
+          <rect x="-10" y="-2" width="40" height="34" rx="17" fill="rgba(88,204,2,0.16)"/>
+          <g transform="translate(0 0)"><rect x="4" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor"/><rect x="10.5" y="4" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="4" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".55"/><rect x="10.5" y="10.5" width="5.5" height="5.5" rx="1.8" fill="currentColor" opacity=".3"/></g>
+        </g><g transform="translate(212 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+        </g><g transform="translate(285 14)" fill="#6F7684">
+          
+          <g transform="translate(0 0)"><path d="M10 16.5S4 12.9 4 8.4A3.4 3.4 0 0 1 10 6a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.1-6 8.1Z" fill="currentColor"/></g>
+        </g>
+  </g>
+  <rect x="128" y="825" width="134" height="5" rx="2.5" fill="#F5F5F7" opacity=".86"/>
+</svg>
